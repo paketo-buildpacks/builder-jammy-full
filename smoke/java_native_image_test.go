@@ -61,7 +61,7 @@ func testJavaNativeImage(t *testing.T, context spec.G, it spec.S) {
 				WithEnv(map[string]string{
 					"BP_NATIVE_IMAGE":          "true",
 					"BP_MAVEN_BUILD_ARGUMENTS": "-Dmaven.test.skip=true --no-transfer-progress package -Pnative",
-					"BP_JVM_VERSION":           "17",
+					"BP_JVM_VERSION":           "25",
 				}).
 				Execute(name, source)
 			Expect(err).ToNot(HaveOccurred(), logs.String)
